@@ -52,6 +52,7 @@
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -127,6 +128,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/muppidishivanag/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/muppidishivanag/LEETCODE/tree/master/0023-merge-k-sorted-lists) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/muppidishivanag/LEETCODE/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -140,6 +142,7 @@
 | [0141-linked-list-cycle](https://github.com/muppidishivanag/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Dynamic Programming
 |  |
@@ -227,6 +230,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 | [0147-insertion-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -309,6 +313,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/muppidishivanag/LEETCODE/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
