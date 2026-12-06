@@ -12,6 +12,7 @@
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,6 +38,7 @@
 | [0013-roman-to-integer](https://github.com/muppidishivanag/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Recursion
 |  |
 | ------- |
@@ -136,6 +138,7 @@
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
