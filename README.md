@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/muppidishivanag/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
+| [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@
 | [0071-simplify-path](https://github.com/muppidishivanag/LEETCODE/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/muppidishivanag/LEETCODE/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/muppidishivanag/LEETCODE/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 ## Sliding Window
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/muppidishivanag/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 ## Stack
 |  |
 | ------- |
@@ -147,4 +150,12 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
+## Matrix
+|  |
+| ------- |
+| [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
