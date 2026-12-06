@@ -1,0 +1,31 @@
+class Solution {
+public:
+    string convert(string s, int numRows) {
+        if (numRows == 1 || numRows >= static_cast<int>(s.size())) {
+            return s;
+        }
+
+        vector<string> rows(numRows);
+        int currentRow = 0;
+        bool goingDown = false;
+
+        for (char c : s) {
+            rows[currentRow] += c;
+
+            // Reverse direction at the top or bottom row
+            if (currentRow == 0 || currentRow == numRows - 1) {
+                goingDown = !goingDown;
+            }
+
+            currentRow += goingDown ? 1 : -1;
+        }
+
+        string result;
+        result.reserve(s.size());
+        for (const string& row : rows) {
+            result += row;
+        }
+
+        return result;
+    }
+};
