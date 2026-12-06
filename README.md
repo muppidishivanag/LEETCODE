@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
+| [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 ## Hash Table
 |  |
 | ------- |
@@ -122,6 +123,7 @@
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/muppidishivanag/LEETCODE/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -174,4 +176,9 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
