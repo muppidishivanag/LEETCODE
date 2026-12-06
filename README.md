@@ -61,6 +61,7 @@
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/muppidishivanag/LEETCODE/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/muppidishivanag/LEETCODE/tree/master/0072-edit-distance) |
 ## Sliding Window
 |  |
 | ------- |
@@ -87,6 +88,7 @@
 | [0022-generate-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
+| [0072-edit-distance](https://github.com/muppidishivanag/LEETCODE/tree/master/0072-edit-distance) |
 ## Manacher
 |  |
 | ------- |
