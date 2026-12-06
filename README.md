@@ -11,6 +11,7 @@
 | [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/muppidishivanag/LEETCODE/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/muppidishivanag/LEETCODE/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0097-interleaving-string) |
@@ -124,6 +126,7 @@
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/muppidishivanag/LEETCODE/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -172,11 +175,13 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/muppidishivanag/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
