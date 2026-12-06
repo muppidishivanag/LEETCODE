@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/muppidishivanag/LEETCODE/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/muppidishivanag/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
+| [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [0058-length-of-last-word](https://github.com/muppidishivanag/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/muppidishivanag/LEETCODE/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 ## Sliding Window
 |  |
 | ------- |
@@ -125,6 +127,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 ## Greedy
 |  |
 | ------- |
