@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/muppidishivanag/LEETCODE/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/muppidishivanag/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
 | ------- |
@@ -15,6 +16,7 @@
 | [0013-roman-to-integer](https://github.com/muppidishivanag/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/muppidishivanag/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/muppidishivanag/LEETCODE/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 ## Linked List
 |  |
 | ------- |
@@ -51,6 +53,7 @@
 | [0038-count-and-say](https://github.com/muppidishivanag/LEETCODE/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -121,4 +124,8 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
