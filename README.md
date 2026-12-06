@@ -39,6 +39,7 @@
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/muppidishivanag/LEETCODE/tree/master/0224-basic-calculator) |
 ## Recursion
 |  |
 | ------- |
@@ -46,6 +47,7 @@
 | [0010-regular-expression-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
+| [0224-basic-calculator](https://github.com/muppidishivanag/LEETCODE/tree/master/0224-basic-calculator) |
 ## String
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 | [0091-decode-ways](https://github.com/muppidishivanag/LEETCODE/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/muppidishivanag/LEETCODE/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0097-interleaving-string) |
+| [0224-basic-calculator](https://github.com/muppidishivanag/LEETCODE/tree/master/0224-basic-calculator) |
 ## Sliding Window
 |  |
 | ------- |
@@ -141,6 +144,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+| [0224-basic-calculator](https://github.com/muppidishivanag/LEETCODE/tree/master/0224-basic-calculator) |
 ## Bracket Sequences
 |  |
 | ------- |
