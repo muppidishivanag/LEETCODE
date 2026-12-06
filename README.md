@@ -145,6 +145,7 @@
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/muppidishivanag/LEETCODE/tree/master/0224-basic-calculator) |
+| [0225-implement-stack-using-queues](https://github.com/muppidishivanag/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -229,6 +230,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+| [0225-implement-stack-using-queues](https://github.com/muppidishivanag/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -237,4 +239,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/muppidishivanag/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
