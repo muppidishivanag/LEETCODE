@@ -31,6 +31,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/muppidishivanag/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0010-regular-expression-matching) |
+| [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 ## String
 |  |
 | ------- |
@@ -49,6 +50,7 @@
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/muppidishivanag/LEETCODE/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 ## Sliding Window
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [0010-regular-expression-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 ## Manacher
 |  |
 | ------- |
@@ -114,4 +117,8 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
+## Greedy
+|  |
+| ------- |
+| [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 <!---LeetCode Topics End-->
