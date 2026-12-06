@@ -28,6 +28,7 @@
 | [0141-linked-list-cycle](https://github.com/muppidishivanag/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
+| [0160-intersection-of-two-linked-lists](https://github.com/muppidishivanag/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 ## Linked List
 |  |
 | ------- |
@@ -53,6 +54,7 @@
 | [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/muppidishivanag/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -143,6 +145,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/muppidishivanag/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Dynamic Programming
 |  |
