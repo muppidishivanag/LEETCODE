@@ -27,6 +27,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/muppidishivanag/LEETCODE/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/muppidishivanag/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 ## Linked List
 |  |
 | ------- |
@@ -49,6 +50,7 @@
 | [0141-linked-list-cycle](https://github.com/muppidishivanag/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 | [0234-palindrome-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Math
 |  |
@@ -278,6 +280,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/muppidishivanag/LEETCODE/tree/master/0225-implement-stack-using-queues) |
@@ -318,4 +321,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/muppidishivanag/LEETCODE/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/muppidishivanag/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/muppidishivanag/LEETCODE/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
