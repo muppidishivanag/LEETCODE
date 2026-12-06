@@ -28,6 +28,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/muppidishivanag/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 ## Math
 |  |
 | ------- |
@@ -42,6 +43,7 @@
 | [0002-add-two-numbers](https://github.com/muppidishivanag/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
+| [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 ## String
 |  |
 | ------- |
@@ -94,6 +96,7 @@
 | [0005-longest-palindromic-substring](https://github.com/muppidishivanag/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -130,6 +133,7 @@
 | [0085-maximal-rectangle](https://github.com/muppidishivanag/LEETCODE/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0143-reorder-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0143-reorder-list) |
 ## Bracket Sequences
 |  |
 | ------- |
