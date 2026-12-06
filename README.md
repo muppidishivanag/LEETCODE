@@ -140,6 +140,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/muppidishivanag/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -210,6 +211,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 ## Binary Tree
 |  |
 | ------- |
@@ -217,8 +219,18 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/muppidishivanag/LEETCODE/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/muppidishivanag/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/muppidishivanag/LEETCODE/tree/master/0155-min-stack) |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0173-binary-search-tree-iterator](https://github.com/muppidishivanag/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
 <!---LeetCode Topics End-->
