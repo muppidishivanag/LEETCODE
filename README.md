@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/muppidishivanag/LEETCODE/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/muppidishivanag/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/muppidishivanag/LEETCODE/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
@@ -89,6 +90,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/muppidishivanag/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,6 +98,7 @@
 | [0010-regular-expression-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/muppidishivanag/LEETCODE/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/muppidishivanag/LEETCODE/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/muppidishivanag/LEETCODE/tree/master/0087-scramble-string) |
@@ -117,6 +120,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/muppidishivanag/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/muppidishivanag/LEETCODE/tree/master/0071-simplify-path) |
 ## Bracket Sequences
 |  |
@@ -166,4 +170,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/muppidishivanag/LEETCODE/tree/master/0079-word-search) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/muppidishivanag/LEETCODE/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
