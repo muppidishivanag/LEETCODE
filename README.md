@@ -28,6 +28,7 @@
 | [0012-integer-to-roman](https://github.com/muppidishivanag/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/muppidishivanag/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 ## Recursion
 |  |
 | ------- |
@@ -56,6 +57,7 @@
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/muppidishivanag/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/muppidishivanag/LEETCODE/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 ## Sliding Window
 |  |
 | ------- |
@@ -122,6 +124,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/muppidishivanag/LEETCODE/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 ## Greedy
 |  |
 | ------- |
@@ -130,4 +133,8 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/muppidishivanag/LEETCODE/tree/master/0049-group-anagrams) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/muppidishivanag/LEETCODE/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
